@@ -102,7 +102,7 @@ export const programs: Program[] = [
     icon: Users,
     title: "Teachers to Mentors",
     category: "Skills Building & Empowerment",
-    image: "/images/programs/teachers-to-mentors.png",
+    image: "/images/programs/teachers-to-mentors.jpg",
     description:
       "Teachers to Mentors is an institutional strengthening initiative that equips educators with the skills to prevent, identify, and respond to SGBV within schools. Through structured training, teachers are transformed into frontline protectors and mentors who can support students, engage parents, and collaborate with authorities. The program strengthens safeguarding systems within schools and has demonstrated tangible impact, including improved case identification, referral pathways, and student protection outcomes.",
     objectives: [
@@ -119,7 +119,7 @@ export const programs: Program[] = [
     icon: Users,
     title: "Jamii Salama Initiative",
     category: "Creating Safer Spaces",
-    image: "/images/programs/jsi.png",
+    image: "/images/programs/jsi.jpg",
     description: `
   <div class="space-y-6 text-gray-700 leading-relaxed">
 
@@ -231,7 +231,7 @@ export const programs: Program[] = [
     icon: Car,
     title: "Move with Pink (Pink Bajaji Initiative)",
     category: "Skills Building & Empowerment",
-    image: "/images/programs/pbi.png",
+    image: "/images/programs/pbi.jpg",
     description:
       "Move with Pink is a women's economic empowerment and safe mobility initiative that supports women—particularly survivors of SGBV—to become professional drivers and vehicle owners. By integrating women into the transport sector, the initiative creates sustainable income opportunities while offering safe, harassment-free transportation for women and children. Participants now earn stable incomes of up to TZS 50,000 per day, with over 500% income increase, while also gaining financial literacy, confidence, and leadership skills. The initiative is redefining women’s roles in mobility and advancing gender-inclusive transport systems in Tanzania. Implemented in Dar es Salaam",
     objectives: [
@@ -319,7 +319,7 @@ export const programs: Program[] = [
     icon: Scale,
     title: "Policy Advocacy",
     category: "Shifting Attitudes & Norms",
-    image: "/images/programs/policy-advocacy.png",
+    image: "/images/programs/policy-advocacy.jpg",
     description:
       "OVAH engages in policy advocacy to influence laws, systems, and institutional practices that address SGBV and promote gender equality. Through research, stakeholder engagement, and coalition-building, the organization contributes to strengthening national and local responses to violence.",
     objectives: [

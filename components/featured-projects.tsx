@@ -11,7 +11,7 @@ const projects = [
     title: "Pink Bajaji Initiative",
     description:
       "A transformative women's economic empowerment and safe mobility program designed to increase women's participation in the transport sector while addressing sexual and gender-based violence (SGBV) in public spaces. Through the initiative, 17 women aged 18-40 particularly survivors of violence have been trained and licensed, and supported to operate electric three-wheeler taxis (bajajis), enabling them to generate sustainable income earning 507% than what they earned before.",
-    image: "/images/projects/pbi-project.png",
+    image: "/images/projects/pbi-project.jpg",
     link: "#",
   },
   {

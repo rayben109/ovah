@@ -25,7 +25,7 @@ export function TestimonialsSection() {
       content:
         "Before we attended the Teachers to Mentors training, many of us didn't have the skills to recognize or address signs of sexual and gender-based violence among our students. We were often unsure of how to intervene effectively or collaborate with others to resolve such cases.",
       program: "Teachers to Mentors",
-      image: "/images/testimonies/Madam-Khadija.png",
+      image: "/images/testimonies/Madam-Khadija.jpg",
     },
     {
       name: "Othman",
@@ -41,7 +41,7 @@ export function TestimonialsSection() {
       content:
         "During the training, Ms. Veronika Buchumi gave us practical advice that changed everything. She emphasized the importance of following proper legal channels, not just to protect the students but also to safeguard ourselves as teachers. This program has bridged the gap between schools and the legal system, making it possible to protect our students without compromising our own safety.",
       program: "Elimika na Mwajuma & Teachers to Mentors",
-      image: "/images/testimonies/Madam-Eda.png",
+      image: "/images/testimonies/Madam-Eda.jpg",
     },
     {
       name: "Jackline Ringo",
@@ -57,7 +57,7 @@ export function TestimonialsSection() {
       content:
         "This opportunity has changed my life. I now have a stable income that allows me to take care of my daughter and meet our daily needs with dignity.Before, it was difficult to contribute at home, but today I am a provider and a decision-maker in my household. I feel valued, confident, and proud of the work I do. Through the Pink Bajaji Initiative, I am not only earning an income, I am building a better future for my child and showing other women that change is possible.",
       program: "Pink Bajaji Initiative ",
-      image: "/images/testimonies/Amina-Omary.png",
+      image: "/images/testimonies/Amina-Omary.jpg",
     },
   ]
 

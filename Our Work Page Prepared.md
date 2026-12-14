@@ -20,7 +20,7 @@ Recognized as one of the few evidence-based approaches to reducing victimization
 
 \----------------------------------------------------------------------------------------------------------------
 
-Image: /images/programs/teachers-to-mentors.png
+Image: /images/programs/teachers-to-mentors.jpg
 
 ## **Teachers to Mentors**
 
@@ -28,7 +28,7 @@ Teachers to Mentors is an institutional strengthening initiative that equips edu
 
 The program strengthens safeguarding systems within schools and has demonstrated tangible impact, including improved case identification, referral pathways, and student protection outcomes. \----------------------------------------------------------------------------------------------------------------
 
-Image: /images/programs/jsi.png
+Image: /images/programs/jsi.jpg
 
 ## **Jamii Salama Initiative**
 
@@ -40,7 +40,7 @@ The initiative has strengthened community engagement, improved access to support
 
 \----------------------------------------------------------------------------------------------------------------
 
-Image: /images/programs/pbi.png
+Image: /images/programs/pbi.jpg
 
 ## **Move with Pink (Pink Bajaji Initiative)**
 
@@ -78,7 +78,7 @@ Through safe, confidential, and survivor-centered approaches, OVAH supports indi
 
 ## **\----------------------------------------------------------------------------------------------------------------**
 
-## **Image: /images/programs/policy-advocacy.png**
+## **Image: /images/programs/policy-advocacy.jpg**
 
 ## **Policy Advocacy**
 
