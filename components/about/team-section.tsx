@@ -23,7 +23,19 @@ export function TeamSection() {
     {
       name: "Ezira Sansi",
       role: "MEL Officer",
-      imageUrl: "/images/team/placeholder.jpg",
+      imageUrl: "/images/team/ezira-sansi-mel.jpg",
+      linkedin: "https://linkedin.com/in/",
+    },
+    {
+      name: "Julieth Lucas",
+      role: "Programs Officer",
+      imageUrl: "/images/team/julieth-lucas-programs.jpg",
+      linkedin: "https://linkedin.com/in/",
+    },
+    {
+      name: "Caroline Kizito",
+      role: "Programs Officer",
+      imageUrl: "/images/team/caroline-kizito-programs.jpg",
       linkedin: "https://linkedin.com/in/",
     },
     /* {
