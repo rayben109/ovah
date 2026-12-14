@@ -78,18 +78,6 @@ const PRESETS = [
     photo: "/images/team/caroline-kizito-programs.jpg",
   },
   {
-    label: "Carina Wolfram",
-    name: "Carina Wolfram",
-    title: "MEL Manager",
-    photo: "",
-  },
-  {
-    label: "Jacqueline Octavian",
-    name: "Jacqueline Octavian",
-    title: "Comms and Advocacy Officer",
-    photo: "/images/team/jacqueline-octavian-comms.jpg",
-  },
-  {
     label: "Alfred Rabson",
     name: "Alfred Rabson",
     title: "Finance Officer",
