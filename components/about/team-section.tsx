@@ -38,12 +38,6 @@ export function TeamSection() {
       imageUrl: "/images/team/caroline-kizito-programs.jpg",
       linkedin: "https://linkedin.com/in/",
     },
-    /* {
-      name: "Jacqueline Octavian",
-      role: "Comms and Advocacy Officer",
-      imageUrl: "/images/team/jacqueline-octavian-comms.jpg",
-      linkedin: "https://linkedin.com/in/",
-    }, */
     {
       name: "Alfred Rabson",
       role: "Finance Officer",
