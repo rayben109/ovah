@@ -18,7 +18,7 @@ export function FounderMessageSection() {
           >
             <div className="relative w-full aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-rose-100">
               <Image
-                src="/images/team/Modesta.JPG"
+                src="/images/team/modesta-joseph-founder-message.jpg"
                 alt="Founder portrait"
                 fill
                 className="object-cover"
