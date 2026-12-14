@@ -60,6 +60,24 @@ const PRESETS = [
     photo: "/images/team/teddy-john-pm.jpg",
   },
   {
+    label: "Ezira Sansi",
+    name: "Ezira Sansi",
+    title: "MEL Officer",
+    photo: "/images/team/ezira-sansi-mel.jpg",
+  },
+  {
+    label: "Julieth Lucas",
+    name: "Julieth Lucas",
+    title: "Programs Officer",
+    photo: "/images/team/julieth-lucas-programs.jpg",
+  },
+  {
+    label: "Caroline Kizito",
+    name: "Caroline Kizito",
+    title: "Programs Officer",
+    photo: "/images/team/caroline-kizito-programs.jpg",
+  },
+  {
     label: "Carina Wolfram",
     name: "Carina Wolfram",
     title: "MEL Manager",
