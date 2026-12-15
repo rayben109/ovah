@@ -124,14 +124,16 @@ export function PastEventsSection({ events: pastEvents }: { events: PastEvent[] 
                           <ImageIcon className="mr-2 h-4 w-4" />
                           View Gallery
                         </Button>
-                        <Button
-                          variant="outline"
-                          onClick={() => window.open(event.reportUrl, "_blank")}
-                          className="border-[#182858] text-[#182858] hover:bg-[#182858] hover:text-white bg-transparent"
-                        >
-                          <FileText className="mr-2 h-4 w-4" />
-                          Read Report
-                        </Button>
+                        {event.reportUrl && (
+                          <Button
+                            variant="outline"
+                            onClick={() => window.open(event.reportUrl, "_blank")}
+                            className="border-[#182858] text-[#182858] hover:bg-[#182858] hover:text-white bg-transparent"
+                          >
+                            <FileText className="mr-2 h-4 w-4" />
+                            Read Report
+                          </Button>
+                        )}
                       </div>
                     </div>
                   </div>
